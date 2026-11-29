@@ -954,6 +954,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/swaroopstack/Leetcode-daily/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/swaroopstack/Leetcode-daily/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/swaroopstack/Leetcode-daily/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/swaroopstack/Leetcode-daily/tree/master/0933-number-of-recent-calls) |
 | [1032-stream-of-characters](https://github.com/swaroopstack/Leetcode-daily/tree/master/1032-stream-of-characters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/swaroopstack/Leetcode-daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1472-design-browser-history](https://github.com/swaroopstack/Leetcode-daily/tree/master/1472-design-browser-history) |
@@ -964,6 +965,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/swaroopstack/Leetcode-daily/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/swaroopstack/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/swaroopstack/Leetcode-daily/tree/master/0239-sliding-window-maximum) |
+| [0933-number-of-recent-calls](https://github.com/swaroopstack/Leetcode-daily/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/swaroopstack/Leetcode-daily/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
 |  |
@@ -1168,6 +1170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/swaroopstack/Leetcode-daily/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/swaroopstack/Leetcode-daily/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/swaroopstack/Leetcode-daily/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/swaroopstack/Leetcode-daily/tree/master/0933-number-of-recent-calls) |
 | [1032-stream-of-characters](https://github.com/swaroopstack/Leetcode-daily/tree/master/1032-stream-of-characters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/swaroopstack/Leetcode-daily/tree/master/1352-product-of-the-last-k-numbers) |
 | [1472-design-browser-history](https://github.com/swaroopstack/Leetcode-daily/tree/master/1472-design-browser-history) |
