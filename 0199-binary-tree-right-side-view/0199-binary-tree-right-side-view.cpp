@@ -20,10 +20,11 @@ public:
         q.push(root);
         while(!q.empty()){
             int sz=q.size();
-            vector<int> temp;
             while(sz--){
                 auto node=q.front();
-                temp.push_back(node->val);
+                if(sz==0){
+                    ans.push_back(node->val);
+                }
                 if(node->left){
                     q.push(node->left);
                 }
@@ -32,7 +33,7 @@ public:
                 }
                 q.pop();
             }
-            ans.push_back(temp.back());
+
         }
         return ans;
     }
