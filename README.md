@@ -631,6 +631,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/swaroopstack/Leetcode-daily/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/swaroopstack/Leetcode-daily/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0337-house-robber-iii) |
+| [0338-counting-bits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/swaroopstack/Leetcode-daily/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/swaroopstack/Leetcode-daily/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/swaroopstack/Leetcode-daily/tree/master/0416-partition-equal-subset-sum) |
@@ -1084,6 +1085,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/swaroopstack/Leetcode-daily/tree/master/0078-subsets) |
 | [0187-repeated-dna-sequences](https://github.com/swaroopstack/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
+| [0338-counting-bits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0338-counting-bits) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/swaroopstack/Leetcode-daily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0779-k-th-symbol-in-grammar](https://github.com/swaroopstack/Leetcode-daily/tree/master/0779-k-th-symbol-in-grammar) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/swaroopstack/Leetcode-daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
