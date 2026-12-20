@@ -730,6 +730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/swaroopstack/Leetcode-daily/tree/master/0583-delete-operation-for-two-strings) |
 | [0606-construct-string-from-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0606-construct-string-from-binary-tree) |
 | [0647-palindromic-substrings](https://github.com/swaroopstack/Leetcode-daily/tree/master/0647-palindromic-substrings) |
+| [0649-dota2-senate](https://github.com/swaroopstack/Leetcode-daily/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/swaroopstack/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/swaroopstack/Leetcode-daily/tree/master/0692-top-k-frequent-words) |
 | [0709-to-lower-case](https://github.com/swaroopstack/Leetcode-daily/tree/master/0709-to-lower-case) |
@@ -1052,6 +1053,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/swaroopstack/Leetcode-daily/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/swaroopstack/Leetcode-daily/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/swaroopstack/Leetcode-daily/tree/master/0239-sliding-window-maximum) |
+| [0649-dota2-senate](https://github.com/swaroopstack/Leetcode-daily/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/swaroopstack/Leetcode-daily/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/swaroopstack/Leetcode-daily/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Simulation
@@ -1137,6 +1139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/swaroopstack/Leetcode-daily/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/swaroopstack/Leetcode-daily/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/swaroopstack/Leetcode-daily/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/swaroopstack/Leetcode-daily/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/swaroopstack/Leetcode-daily/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/swaroopstack/Leetcode-daily/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/swaroopstack/Leetcode-daily/tree/master/0881-boats-to-save-people) |
