@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/swaroopstack/Leetcode-daily/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/swaroopstack/Leetcode-daily/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/swaroopstack/Leetcode-daily/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/swaroopstack/Leetcode-daily/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/swaroopstack/Leetcode-daily/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/swaroopstack/Leetcode-daily/tree/master/0872-leaf-similar-trees) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/swaroopstack/Leetcode-daily/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/swaroopstack/Leetcode-daily/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/swaroopstack/Leetcode-daily/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/swaroopstack/Leetcode-daily/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/swaroopstack/Leetcode-daily/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/swaroopstack/Leetcode-daily/tree/master/0994-rotting-oranges) |
@@ -626,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/swaroopstack/Leetcode-daily/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/swaroopstack/Leetcode-daily/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/swaroopstack/Leetcode-daily/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/swaroopstack/Leetcode-daily/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/swaroopstack/Leetcode-daily/tree/master/0841-keys-and-rooms) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/swaroopstack/Leetcode-daily/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -825,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/swaroopstack/Leetcode-daily/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/swaroopstack/Leetcode-daily/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0216-combination-sum-iii) |
+| [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 ## Stack
 |  |
 | ------- |
@@ -1546,4 +1550,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/swaroopstack/Leetcode-daily/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 <!---LeetCode Topics End-->
