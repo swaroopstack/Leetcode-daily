@@ -925,6 +925,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/swaroopstack/Leetcode-daily/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0258-add-digits) |
 | [0273-integer-to-english-words](https://github.com/swaroopstack/Leetcode-daily/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/swaroopstack/Leetcode-daily/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/swaroopstack/Leetcode-daily/tree/master/0367-valid-perfect-square) |
 | [0380-insert-delete-getrandom-o1](https://github.com/swaroopstack/Leetcode-daily/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/swaroopstack/Leetcode-daily/tree/master/0412-fizz-buzz) |
@@ -1554,4 +1555,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/swaroopstack/Leetcode-daily/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
