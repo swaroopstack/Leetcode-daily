@@ -30,11 +30,13 @@ public:
             recover(root->right);
         }
     }
+    unordered_set<int> st;
     bool found=false;
     void check(TreeNode* root,int target){
         if(!root){
             return;
         }
+        st.insert(root->val);
         if(root->val==target){
             found=true;
             return;
@@ -48,6 +50,9 @@ public:
     }
 
     bool find(int target) {
+        if(st.count(target)){
+            return true;
+        }
         found=false;
         check(dummy->left,target);
         return found;
