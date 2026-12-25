@@ -1184,6 +1184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/swaroopstack/Leetcode-daily/tree/master/0078-subsets) |
 | [0187-repeated-dna-sequences](https://github.com/swaroopstack/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
+| [0190-reverse-bits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0190-reverse-bits) |
 | [0338-counting-bits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0338-counting-bits) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/swaroopstack/Leetcode-daily/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0672-bulb-switcher-ii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0672-bulb-switcher-ii) |
@@ -1361,6 +1362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/swaroopstack/Leetcode-daily/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0148-sort-list](https://github.com/swaroopstack/Leetcode-daily/tree/master/0148-sort-list) |
+| [0190-reverse-bits](https://github.com/swaroopstack/Leetcode-daily/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/swaroopstack/Leetcode-daily/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/swaroopstack/Leetcode-daily/tree/master/0347-top-k-frequent-elements) |
