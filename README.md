@@ -1262,6 +1262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0183-customers-who-never-order](https://github.com/swaroopstack/Leetcode-daily/tree/master/0183-customers-who-never-order) |
+| [0184-department-highest-salary](https://github.com/swaroopstack/Leetcode-daily/tree/master/0184-department-highest-salary) |
 | [0619-biggest-single-number](https://github.com/swaroopstack/Leetcode-daily/tree/master/0619-biggest-single-number) |
 | [1045-customers-who-bought-all-products](https://github.com/swaroopstack/Leetcode-daily/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/1070-product-sales-analysis-iii) |
