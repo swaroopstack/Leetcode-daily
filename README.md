@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/swaroopstack/Leetcode-daily/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/swaroopstack/Leetcode-daily/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/swaroopstack/Leetcode-daily/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0437-path-sum-iii) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/swaroopstack/Leetcode-daily/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/swaroopstack/Leetcode-daily/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/swaroopstack/Leetcode-daily/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0437-path-sum-iii) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/swaroopstack/Leetcode-daily/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/swaroopstack/Leetcode-daily/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/swaroopstack/Leetcode-daily/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0437-path-sum-iii) |
@@ -775,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/swaroopstack/Leetcode-daily/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/swaroopstack/Leetcode-daily/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/swaroopstack/Leetcode-daily/tree/master/0208-implement-trie-prefix-tree) |
+| [0257-binary-tree-paths](https://github.com/swaroopstack/Leetcode-daily/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/swaroopstack/Leetcode-daily/tree/master/0273-integer-to-english-words) |
 | [0316-remove-duplicate-letters](https://github.com/swaroopstack/Leetcode-daily/tree/master/0316-remove-duplicate-letters) |
 | [0383-ransom-note](https://github.com/swaroopstack/Leetcode-daily/tree/master/0383-ransom-note) |
@@ -863,6 +867,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/swaroopstack/Leetcode-daily/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/swaroopstack/Leetcode-daily/tree/master/0216-combination-sum-iii) |
+| [0257-binary-tree-paths](https://github.com/swaroopstack/Leetcode-daily/tree/master/0257-binary-tree-paths) |
 | [0797-all-paths-from-source-to-target](https://github.com/swaroopstack/Leetcode-daily/tree/master/0797-all-paths-from-source-to-target) |
 ## Stack
 |  |
